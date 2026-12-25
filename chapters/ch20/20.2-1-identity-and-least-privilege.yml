@@ -1,0 +1,12 @@
+# Building AI Agents on Databricks (January 2027 edition)
+# 20.2 Identity and least privilege
+# As printed in the book. See ERRATA.md for corrections.
+
+resources:
+  apps:
+    support_agent:
+      name: 'agent-support-supervisor'
+      source_code_path: ./
+      user_api_scopes:
+        - sql
+        - genie

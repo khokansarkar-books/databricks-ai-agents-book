@@ -1,0 +1,8 @@
+# Building AI Agents on Databricks (January 2027 edition)
+# 6.4 Hands-on: the Genie Agent as a tool — Step 1 — Add the tool
+# As printed in the book. See ERRATA.md for corrections.
+
+[[tools]]
+id = "policy_agent"
+auth = "user"
+source = { kind = "genie_agent", space_id = "<space_id>" }

@@ -1,0 +1,6 @@
+{
+  "safety/mean": 1.0,
+  "support_policy/mean": 1.0,
+  "cites_current_policy/mean": 1.0,
+  "correctness/mean": 0.86
+}

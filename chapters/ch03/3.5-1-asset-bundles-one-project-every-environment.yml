@@ -1,0 +1,31 @@
+# Building AI Agents on Databricks (January 2027 edition)
+# 3.5 Asset Bundles: one project, every environment
+# As printed in the book. See ERRATA.md for corrections.
+
+bundle:
+  name: support-agent
+
+include:
+  - resources/*.yml
+
+variables:
+  catalog:
+    description: Catalog this target reads and writes
+
+targets:
+  dev:
+    mode: development        # prefixes resources with your name, pauses schedules
+    default: true
+    workspace:
+      host: https://<your-workspace-url>
+    variables:
+      catalog: handbook_dev
+
+  prod:
+    mode: production
+    workspace:
+      host: https://<your-workspace-url>
+    run_as:
+      service_principal_name: <service-principal-application-id>
+    variables:
+      catalog: handbook

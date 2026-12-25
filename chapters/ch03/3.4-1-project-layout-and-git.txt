@@ -1,0 +1,15 @@
+support-agent/
+├── databricks.yml            # the bundle: environments and settings (3.5)
+├── resources/
+│   └── jobs.yml              # jobs and endpoints the bundle deploys
+├── src/support_agent/
+│   ├── agent.py              # the agent loop (Chapter 5)
+│   ├── tools.py              # tool definitions (Part IV)
+│   └── prompts/system.md     # the system prompt, versioned like code
+├── notebooks/
+│   └── 01_first_agent.ipynb  # thin: imports src/, shows traces
+├── evals/
+│   └── questions.jsonl       # evaluation set (Chapter 17)
+├── tests/
+│   └── test_tools.py         # fast unit tests, no model calls
+└── pyproject.toml

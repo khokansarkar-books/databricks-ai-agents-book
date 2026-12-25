@@ -1,0 +1,18 @@
+# Building AI Agents on Databricks (January 2027 edition)
+# 5.4 Anatomy of an Agent Bricks CLI project
+# As printed in the book. See ERRATA.md for corrections.
+
+schema_version = 1
+
+[agent]
+framework = "langgraph"      # or "openai" for the OpenAI Agents SDK
+server = "agentbricks"       # DurableAgentServer; "custom" for your own
+
+[memory_store]
+name = "support-agent-memory"
+
+[session_store]
+name = "support-agent-sessions"
+
+[tracing]
+experiment_name = "/Shared/agentbricks_traces/support-agent"

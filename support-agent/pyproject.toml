@@ -1,0 +1,20 @@
+[project]
+name = "support-agent"
+version = "2027.1.0"
+description = "Companion code for Building AI Agents on Databricks: the Acme support agent"
+requires-python = ">=3.11"
+dependencies = [
+  "databricks-sdk",
+  "databricks-langchain",
+  "langgraph",
+  "langchain-core",
+  "requests",
+  "mlflow[databricks]>=3.1.0",
+]
+
+[dependency-groups]
+dev = ["pytest"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]

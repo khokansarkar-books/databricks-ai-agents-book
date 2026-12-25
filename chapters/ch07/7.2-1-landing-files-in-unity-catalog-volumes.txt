@@ -1,0 +1,7 @@
+/Volumes/handbook/support/policy_docs/
+├── current/                  # only files the agent may cite
+│   ├── returns_policy_2026.pdf
+│   ├── shipping_policy_2026.pdf
+│   └── warranty_terms_2026.pdf
+└── archive/                  # superseded versions, never indexed
+    └── returns_policy_2024.pdf

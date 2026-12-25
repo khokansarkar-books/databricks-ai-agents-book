@@ -1,0 +1,22 @@
+# Managed resources for the support agent (Chapters 5, 6 and 15).
+schema_version = 1
+
+[agent]
+framework = "langgraph"
+server = "agentbricks"       # DurableAgentServer
+
+[memory_store]
+name = "support-agent-memory"
+
+[session_store]
+name = "support-agent-sessions"
+
+[tracing]
+experiment_name = "/Shared/agentbricks_traces/support-agent"
+
+# Added by: agentbricks tools add genie-agent <space_id> --name policy_agent  (Chapter 6, 6.4 Step 1)
+# Replace <space_id> with the ID of your support_policy_agent Genie Agent (Chapter 4).
+[[tools]]
+id = "policy_agent"
+auth = "user"
+source = { kind = "genie_agent", space_id = "<space_id>" }

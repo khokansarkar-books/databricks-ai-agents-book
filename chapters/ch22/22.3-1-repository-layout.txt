@@ -1,0 +1,26 @@
+support-supervisor/
+├── agent.toml                  # managed resources: tools, stores, tracing (Ch 15, 19)
+├── agent_server/
+│   ├── start.py                # set_active_model, autolog (Ch 16, 19)
+│   ├── supervisor.py           # routing and composition (Ch 14)
+│   ├── memory.py               # memory tools and rules (Ch 15)
+│   └── specialists/
+│       ├── policy.py           # AI Search retriever span (Ch 8, 16)
+│       ├── analytics.py        # Genie, user authorization (Ch 9, 20)
+│       └── actions.py          # create_ticket: approval and argument checks (Ch 12, 20)
+├── front_end/                  # support web app: /chat and /feedback (Ch 18, 19)
+├── evaluation/
+│   ├── scorers.py              # judges and code scorers (Ch 17, 18)
+│   ├── datasets.py             # builds support.eval.support_eval (Ch 17, 18, 20)
+│   └── monitoring.py           # live scorers (Ch 21)
+├── jobs/
+│   ├── weekly_digest.py        # Monday background run (Ch 15)
+│   └── daily_trace_summary.py  # monitoring summary (Ch 21)
+├── governance/
+│   └── policies.sql            # custom service policies (Ch 20)
+├── ci/
+│   ├── eval_gate.py            # evaluation gate (Ch 19)
+│   ├── thresholds.json
+│   └── smoke_test.sh
+├── tests/unit/
+└── .github/workflows/release.yml

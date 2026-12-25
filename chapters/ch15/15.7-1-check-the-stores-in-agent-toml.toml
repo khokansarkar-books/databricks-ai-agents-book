@@ -1,0 +1,9 @@
+# Building AI Agents on Databricks (January 2027 edition)
+# 15.7 Hands-on: memory, sessions and a background report — Step 1 — Check the stores in agent.toml
+# As printed in the book. See ERRATA.md for corrections.
+
+[memory_store]
+name = "support-supervisor-memory"
+
+[session_store]
+name = "support-supervisor-sessions"

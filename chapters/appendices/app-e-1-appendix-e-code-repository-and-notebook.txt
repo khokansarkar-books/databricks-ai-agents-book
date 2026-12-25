@@ -1,0 +1,32 @@
+databricks-agents-handbook/
+├── notebooks/
+│   ├── ch03_dev_workflow.py
+│   ├── ch04_genie_agent.py
+│   ├── ch05_code_first_agent.py
+│   ├── ch06_genie_and_code.py
+│   ├── ch07_prepare_documents.sql
+│   ├── ch08_ai_search.py
+│   ├── ch09_genie.py
+│   ├── ch10_uc_functions.sql
+│   ├── ch11_mcp.py
+│   ├── ch12_external_tools_and_approval.py
+│   ├── ch14_supervisor.py
+│   ├── ch15_memory_and_background.py
+│   ├── ch16_tracing.py
+│   ├── ch17_evaluation.py
+│   ├── ch18_human_feedback.py
+│   ├── ch20_governance.sql
+│   └── ch21_monitoring.py
+├── capstone_a_support/          # the repository layout from Chapter 22
+├── capstone_b_finance/
+│   ├── agent_server/            # ask_genie, search_finance_docs, propose_forecast_change
+│   ├── approval_app/
+│   ├── jobs/apply_proposals.sql
+│   └── security/row_filters.sql
+├── capstone_c_invoices/
+│   ├── pipeline/                # parse, classify, extract, headers, lines, routed
+│   ├── review_app/
+│   └── evaluation/calibration.sql
+└── shared/
+    ├── ci/                      # eval_gate.py, smoke_test.sh, release.yml
+    └── scorers/                 # reusable code scorers

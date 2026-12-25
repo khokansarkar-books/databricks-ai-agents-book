@@ -1,0 +1,14 @@
+# Building AI Agents on Databricks (January 2027 edition)
+# 3.5 Asset Bundles: one project, every environment
+# As printed in the book. See ERRATA.md for corrections.
+
+resources:
+  jobs:
+    smoke_test:
+      name: support-agent-smoke-test
+      tasks:
+        - task_key: run_agent
+          notebook_task:
+            notebook_path: ../notebooks/01_first_agent.ipynb
+            base_parameters:
+              catalog: ${var.catalog}
