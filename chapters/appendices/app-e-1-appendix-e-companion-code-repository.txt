@@ -1,0 +1,12 @@
+databricks-ai-agents-book/
+├── chapters/              # all 133 listings as printed, one file each
+│   ├── ch01/ … ch24/      # named by section number, e.g. 5.5-5-add-the-order-tool.py
+│   ├── appendices/
+│   └── README.md          # index: file, section and step
+├── support-agent/         # the Acme support agent after Chapter 12
+│   ├── agent.toml         # stores, tracing and the policy_agent binding (5.4, 6.4)
+│   ├── agent/             # LangGraph agent, system prompt and tools (5.5, 10.6, 12.5)
+│   ├── setup/             # setup SQL, refund function, sample policy PDFs (2.7, 9.5, 10, 12.2)
+│   └── tests/             # unit tests that need no workspace
+├── ERRATA.md              # corrections to the printed listings
+└── README.md              # requirements, run steps and clean-up

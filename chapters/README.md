@@ -256,4 +256,4 @@ Chapter 13 explains patterns and has no listings.
 
 | File | Where in the book |
 | --- | --- |
-| [`app-e-1-appendix-e-code-repository-and-notebook.txt`](appendices/app-e-1-appendix-e-code-repository-and-notebook.txt) | Appendix E — Code repository and notebook index |
+| [`app-e-1-appendix-e-companion-code-repository.txt`](appendices/app-e-1-appendix-e-companion-code-repository.txt) | Appendix E — Companion code repository |

@@ -15,5 +15,5 @@ escalation_judge = make_judge(
         "Answer 'correct' or 'incorrect' and explain which tool calls you relied on."
     ),
     feedback_value_type=Literal["correct", "incorrect"],
-    model="databricks:/databricks-gpt-5-mini",
+    model="databricks:/databricks-gpt-6-1-terra",
 )

@@ -4,6 +4,8 @@ For *Building AI Agents on Databricks*, January 2027 edition. `chapters/` keeps 
 
 ## Corrections to the printed listings
 
+Both are corrected in the book files of 26 December 2026, and `chapters/` now matches them. They stay listed here for readers with earlier copies.
+
 | Section | Issue | What to do |
 | --- | --- | --- |
 | 4.5 Step 1 | The commands copy `returns_policy.pdf`, `shipping_policy.pdf` and `warranty_terms.pdf`, but Chapter 7 (7.2 and 7.6 Step 2) expects `returns_policy_2026.pdf`, `shipping_policy_2026.pdf` and `warranty_terms_2026.pdf` in `policy_docs/current/`. | Use the 2026 file names, as in `support-agent/setup/policy_docs/`, so the register join in 7.6 Step 4 matches. |
@@ -21,7 +23,6 @@ For *Building AI Agents on Databricks*, January 2027 edition. `chapters/` keeps 
 
 - Sample data for the finance and invoice capstones (Chapters 23 and 24); their listings are in `chapters/`.
 - A ticketing system. Point the `ticketing_api` connection at your own, or at a mock that accepts `GET /tickets/{id}` and `POST /tickets`.
-- The planned per-chapter notebooks described in Appendix E. This repository uses `chapters/` and `support-agent/` instead.
 
 ## What has been tested
 
