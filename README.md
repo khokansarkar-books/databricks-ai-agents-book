@@ -72,6 +72,12 @@ DROP CONNECTION IF EXISTS ticketing_api;
 
 Then delete the Genie Agents, the deployed app (`databricks apps delete agent-bricks-support-agent`) and the MLflow experiment.
 
+## Enjoying the book?
+
+If this book or its code helped you, please consider leaving a short, honest review on Amazon. Reviews help other engineers find the book and help keep the series up to date.
+
+**[Write a review on Amazon](https://www.amazon.com/review/create-review?asin=B0HRSRTC3T)** · ⭐ Star this repository on GitHub
+
 ## Also in The Databricks Data and AI Engineering Series
 
 - [Databricks for Data Engineers](https://www.amazon.com/dp/B0HRVF55LK)
